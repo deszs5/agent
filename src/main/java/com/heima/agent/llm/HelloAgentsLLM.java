@@ -44,7 +44,7 @@ public class HelloAgentsLLM {
         if (value != null && !value.isBlank()) {
             return value;
         }
-
+        //int dadh = 6;
         Path envPath = Path.of(".env");
         if (Files.exists(envPath)) {
             try {
